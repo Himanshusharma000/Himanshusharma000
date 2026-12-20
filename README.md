@@ -2,65 +2,45 @@
 
 ### Aspiring Data / BI Analyst | Python · SQL · Power BI · Data Analytics · Machine Learning
 
-I build reproducible data projects around business questions: transaction analysis, customer retention and demand planning. My featured portfolio uses documented public datasets and clearly distinguishes source facts, modelling assumptions and generated outputs.
+I build reproducible data projects around business questions: transaction analysis, customer retention and retail demand planning. My portfolio focuses on clear business framing, reproducible workflows, model evaluation, SQL analysis and transparent data limitations.
 
-## Featured portfolio
+## Featured projects
 
 ### 1. E-commerce Business Intelligence & Revenue Analytics
-**Real source data:** UCI Online Retail II — 1,067,371 transaction lines from a UK online retailer across two years.
+**Python · Pandas · SQL · SQLite · Streamlit · Plotly · Power BI**
 
-Python · Pandas · SQLite · SQL · Streamlit · Plotly
+End-to-end analysis of the UCI Online Retail II historical transaction dataset. Includes data validation and cleaning, revenue and order KPIs, country/product analysis, cancellation analysis, RFM segmentation, cohort retention, a SQLite database, SQL queries and an interactive dashboard.
 
-- Data validation, cleaning and transaction-level transformation
-- Revenue, order, AOV, country and product KPI analysis
-- Cancellation/return analysis, customer RFM and cohort retention
-- Queryable SQLite database and interactive dashboard
-
-[Open source, SQL and dashboard code](https://github.com/Himanshusharma000/health-awareness-app/tree/main/ecommerce-bi) · [Dataset source](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
+[Project repository](https://github.com/Himanshusharma000/ecommerce-business-intelligence) · [UCI dataset](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
 
 ### 2. Customer Churn Prediction & Retention Intelligence
-**Real published sample:** IBM Telco Customer Churn — 7,043 anonymised rows representing a fictional telecom provider.
+**Python · Pandas · Scikit-learn · SQL · Streamlit · SHAP (optional)**
 
-Python · Pandas · Scikit-learn · SQL · SHAP · Streamlit
+A reproducible churn modelling workflow using IBM's public fictional telecom sample. Includes leakage-aware preprocessing, model comparison, validation-based threshold selection, precision/recall/F1, ROC-AUC and PR-AUC, confusion matrix, permutation importance and a scoring app.
 
-- Leakage-aware train/validation/test workflow
-- Logistic Regression, Random Forest and HistGradientBoosting comparison
-- Imbalance-aware modelling and validation-based threshold selection
-- Precision, recall, F1, ROC-AUC, PR-AUC and confusion matrix
-- Permutation importance, optional SHAP explanations and SQL analysis
+[Project repository](https://github.com/Himanshusharma000/customer-churn-retention-intelligence) · [IBM dataset source](https://github.com/IBM/telco-customer-churn-on-icp4d)
 
-[Open source, model and app](https://github.com/Himanshusharma000/health-awareness-app/tree/main/churn-retention-intelligence) · [IBM dataset source](https://github.com/IBM/telco-customer-churn-on-icp4d)
+### 3. Retail Demand Forecasting & Inventory Planning
+**Python · Pandas · Scikit-learn · Time Series · SQL · Streamlit**
 
-### 3. Demand Forecasting & Inventory Optimization
-**Real historical data:** M5 Walmart retail sales forecasting competition dataset.
+A retail sales forecasting case study using the M5 Walmart competition data. Includes chronological holdout evaluation, seasonal-naive and moving-average baselines, gradient-boosting forecasts, MAE/RMSE/WAPE and reorder guidance using user-entered inventory and lead-time assumptions.
 
-Python · Pandas · Scikit-learn · Time Series · SQL · Streamlit
-
-- Chronological holdout evaluation with seasonal-naive and moving-average baselines
-- Gradient-boosting model with lag and calendar features
-- MAE, RMSE and WAPE comparison
-- Recursive 28-day SKU/store forecasts
-- Reorder-point and suggested-order calculations using user-entered stock, lead-time and service-level assumptions
-
-[Open source, forecast and app](https://github.com/Himanshusharma000/health-awareness-app/tree/main/demand-inventory-forecasting) · [Dataset and competition rules](https://www.kaggle.com/competitions/m5-forecasting-accuracy/data)
-
-## Reproducibility and data transparency
-
-- Raw datasets are downloaded by the project scripts and are not committed to GitHub.
-- Each project documents the source, license/terms, setup, outputs and limitations.
-- No synthetic metrics, fabricated business impact, live-company claims or unverified deployments are presented.
-- Run the pipelines locally before quoting any metric in a CV or interview.
-- Screenshots should be captured from the locally running dashboards after the datasets and pipelines have been run; no mock screenshots are represented as real app output.
+[Project repository](https://github.com/Himanshusharma000/retail-demand-forecasting) · [Kaggle dataset and rules](https://www.kaggle.com/competitions/m5-forecasting-accuracy/data)
 
 ## Other projects
-
 - [LIBTrack — Python + SQLite library manager](https://github.com/Himanshusharma000/Library-management-system)
-- [Health Awareness App — React + Express educational application](https://github.com/Himanshusharma000/health-awareness-app/tree/main/health-awareness-app)
+- [Health Awareness App — React + Express educational application](https://github.com/Himanshusharma000/health-awareness-app)
 - [Smart Task Manager](https://github.com/Himanshusharma000/todo-app)
 - [Pediatric Hospital Management UI — frontend prototype](https://github.com/Himanshusharma000/hospital-management-system)
 
-## Contact
+## Reproducibility and data transparency
+- Raw datasets are downloaded locally and are not committed to these repositories.
+- Dataset sources, terms, setup instructions and limitations are documented in each project.
+- Metrics and business impact are not claimed until generated by a reproducible run.
+- Dashboard screenshots should be captured from the real running applications; no mock screenshots are presented as evidence.
+- The M5 inventory recommendations use user-supplied stock and lead-time assumptions; these fields are not provided by the sales dataset.
 
+## Contact
 - GitHub: [Himanshusharma000](https://github.com/Himanshusharma000)
 - Email: himanshusharma10802@gmail.com
 - LinkedIn: [linkedin.com/in/himanshuu24](https://linkedin.com/in/himanshuu24)
