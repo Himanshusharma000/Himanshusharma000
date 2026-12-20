@@ -1,102 +1,45 @@
-# 👋 Hi, I'm Himanshu Sharma
+# Himanshu Sharma
 
-### Data Science Student | Machine Learning | Data Analytics | Python | SQL
+### Data Science Student | Python | SQL | Data Analytics | Machine Learning
 
-I’m a 4th-year Data Science student focused on turning data into useful insights, machine-learning solutions, and practical applications.
+I am a Data Science student building practical projects in data analysis, machine learning, database applications and web development.
 
-I enjoy building projects that follow the complete workflow:
+## Projects
 
-**Problem → Data → Cleaning → Analysis → Modeling → Evaluation → Result**
+| Project | Area | Technologies | Repository |
+|---|---|---|---|
+| Sales Analytics | Data Analytics | Python, Pandas, NumPy | [View project](https://github.com/HimanshuSharma000/health-awareness-app/tree/main/sales-analytics) |
+| Customer Churn Prediction | Machine Learning | Python, Pandas, NumPy, Scikit-learn | [View project](https://github.com/HimanshuSharma000/health-awareness-app/tree/main/customer-churn-ml) |
+| Cognitive Risk Classification Study | Machine Learning exercise | Python, Scikit-learn, PCA | [View project](https://github.com/HimanshuSharma000/health-awareness-app/tree/main/alzheimer-ml) |
+| Health Awareness App | Full-stack web application | React, Node.js, Express, MongoDB | [View project](https://github.com/HimanshuSharma000/health-awareness-app/tree/main/health-awareness-app) |
+| Student Attendance Analyser | Python / CSV processing | Python, CSV, unittest | [View project](https://github.com/HimanshuSharma000/student-attendace-analyser-) |
+| LIBTrack | Database application | Python, SQLite, SQL | [View project](https://github.com/HimanshuSharma000/Library-management-system) |
+| Pediatric Hospital Management UI | Frontend prototype | HTML, CSS, JavaScript | [View project](https://github.com/HimanshuSharma000/hospital-management-system) |
+| Smart Task Manager | Frontend application | HTML, CSS, JavaScript, localStorage | [View project](https://github.com/HimanshuSharma000/todo-app) |
 
----
+## Technical areas represented in my repositories
 
-## 🧠 About Me
+- Python programming and CSV/file handling
+- Data preparation and aggregation with Pandas and NumPy
+- Classification workflows with Scikit-learn
+- Model evaluation and comparison
+- PCA / dimensionality reduction
+- SQL and SQLite database operations
+- React interfaces and Node.js / Express APIs
+- MongoDB data models
+- HTML, CSS and JavaScript
 
-- 🎓 Data Science student at Lovely Professional University
-- 📊 Interested in Data Science, Machine Learning, Data Analytics and BI
-- 🐍 Strong focus on Python, Pandas, NumPy and Scikit-learn
-- 🗄️ Working with SQL and relational databases
-- 📈 Interested in dashboards, EDA and business-focused analytics
-- 💻 Also build full-stack applications using modern web technologies
-- 🚀 Building practical projects for entry-level opportunities
+## Important project notes
 
----
+- The customer churn and cognitive-risk exercises use generated synthetic datasets.
+- The cognitive-risk project is not a clinical Alzheimer's dataset or diagnostic tool.
+- The sales analytics data is generated for demonstration and is not company financial data.
+- The health awareness application is an educational project, not a medical service.
+- Project completion status varies; please see each repository's README and testing notes.
 
-## 🛠️ Tech Stack
+## Contact
 
-### Data & Analytics
-`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Excel` `Power BI` `EDA` `SQL`
+- GitHub: [HimanshuSharma000](https://github.com/HimanshuSharma000)
+- Email: himanshusharma10802@gmail.com
+- LinkedIn profile link previously used: [linkedin.com/in/himanshuu24](https://linkedin.com/in/himanshuu24)
 
-### Machine Learning
-`Scikit-learn` `XGBoost` `PCA` `Logistic Regression` `Random Forest` `Classification` `Model Evaluation`
-
-### Development
-`Java` `C++` `C#` `JavaScript` `HTML` `CSS` `Bootstrap`
-
-### Full Stack & Databases
-`React.js` `Node.js` `Express.js` `MongoDB` `MySQL` `SQLite`
-
-### Tools
-`Git` `GitHub` `VS Code` `Docker`
-
----
-
-## ⭐ Featured Projects
-
-| Project | Focus | Technologies |
-|---|---|---|
-| [🧠 Cognitive Risk Classification](https://github.com/Himanshusharma000/health-awareness-app/tree/main/alzheimer-ml) | ML + PCA | Python, Scikit-learn, PCA |
-| [📉 Customer Churn Prediction](https://github.com/Himanshusharma000/health-awareness-app/tree/main/customer-churn-ml) | Classification | Python, Pandas, Scikit-learn |
-| [📊 Sales Analytics](https://github.com/Himanshusharma000/health-awareness-app/tree/main/sales-analytics) | Analytics | Python, Pandas, NumPy |
-| [❤️ Health Awareness App](https://github.com/Himanshusharma000/health-awareness-app/tree/main/health-awareness-app) | Full Stack | React, Node.js, MongoDB, Docker |
-| [📚 LIBTrack](https://github.com/Himanshusharma000/Library-management-system) | Database Application | Python, SQLite, SQL |
-| [🏥 Pediatric Hospital Management](https://github.com/Himanshusharma000/hospital-management-system) | Web Development | HTML, CSS, JavaScript |
-| [✅ Smart Task Manager](https://github.com/Himanshusharma000/todo-app) | Frontend | HTML, CSS, JavaScript |
-
----
-
-## 📊 What I Work On
-
-- Exploratory Data Analysis and visualization
-- Data cleaning and preprocessing
-- Feature engineering
-- Dimensionality reduction with PCA
-- Classification and model comparison
-- Confusion matrices and evaluation metrics
-- SQL queries and database workflows
-- Dashboard-oriented analytics
-- Full-stack web applications
-
----
-
-## 📜 Certifications & Learning
-
-- **MERN Stack, DevOps & Cloud Computing** — CipherSchools
-- **Cloud Computing** — NPTEL / IIT Kharagpur
-- **Computational Theory: Language Principle & Finite Automata Theory** — Infosys Springboard
-- **Introduction to Hardware and Operating Systems** — IBM / Coursera
-- **Build-a-Thon Hackathon Participation**
-
-Credentials are represented conservatively and are not presented as professional experience.
-
----
-
-## 🎯 Current Goal
-
-To build a strong, recruiter-ready portfolio demonstrating practical ability across:
-
-**Data → Insights → Models → Applications**
-
-I’m especially interested in entry-level opportunities involving **Data Analytics, Data Science, Business Intelligence, Machine Learning and Python/SQL development**.
-
----
-
-## 📫 Connect With Me
-
-- 💼 [LinkedIn](https://linkedin.com/in/himanshuu24)
-- 🐙 [GitHub](https://github.com/Himanshusharma000)
-- 📧 `himanshusharma10802@gmail.com`
-
----
-
-> **Build projects. Learn continuously. Let the work speak.**
