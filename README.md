@@ -1,46 +1,103 @@
-# Himanshu Sharma
+<!-- Profile README for Himanshu Sharma -->
+<div align="center">
 
-### Aspiring Data / BI Analyst | Python · SQL · Power BI · Data Analytics · Machine Learning
+# Hi, I'm Himanshu Sharma 👋
 
-I build reproducible data projects around business questions: transaction analysis, customer retention and retail demand planning. My portfolio focuses on clear business framing, reproducible workflows, model evaluation, SQL analysis and transparent data limitations.
+### Aspiring Data Analyst / BI Analyst | Data Science Student
 
-## Featured projects
+**Python · SQL · Data Analytics · Machine Learning · Business Intelligence**
+
+I enjoy turning raw data into clear analysis, reproducible workflows and practical dashboards. My portfolio focuses on business questions, transparent methodology and honest evaluation—not inflated project claims.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Himanshusharma000-181717?logo=github)](https://github.com/Himanshusharma000)
+[![Portfolio projects](https://img.shields.io/badge/Featured%20projects-3-blue)](https://github.com/Himanshusharma000?tab=repositories)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-red?logo=gmail)](mailto:himanshusharma10802@gmail.com)
+
+</div>
+
+---
+
+## 🚀 Featured portfolio projects
+
+These are the three main projects I am developing and documenting as portfolio case studies.
 
 ### 1. E-commerce Business Intelligence & Revenue Analytics
-**Python · Pandas · SQL · SQLite · Streamlit · Plotly · Power BI**
 
-End-to-end analysis of the UCI Online Retail II historical transaction dataset. The verified run processed 1,067,371 source rows and retained 1,041,670 positive sales lines, with £20,972,594.57 positive-sales transaction revenue before deducting returns/cancellations (not net revenue, profit or margin). Includes data validation and cleaning, revenue and order KPIs, country/product analysis, cancellation analysis, RFM segmentation, cohort retention, a SQLite database, SQL queries and an interactive dashboard.
+[![Repository](https://img.shields.io/badge/OPEN%20PROJECT-GitHub-181717?logo=github)](https://github.com/Himanshusharma000/ecommerce-business-intelligence)
+[![CI](https://github.com/Himanshusharma000/ecommerce-business-intelligence/actions/workflows/python-quality.yml/badge.svg)](https://github.com/Himanshusharma000/ecommerce-business-intelligence/actions/workflows/python-quality.yml)
 
-[Project repository](https://github.com/Himanshusharma000/ecommerce-business-intelligence) · [UCI dataset](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
+An end-to-end analysis of the UCI Online Retail II historical transaction dataset. The workflow cleans and validates transaction data, creates sales and customer KPI tables, builds a SQLite database, and presents the analysis through a Streamlit dashboard.
+
+**Focus:** transaction analytics, SQL, revenue reporting, RFM segmentation, cohort analysis and dashboarding.
+
+**Stack:** Python, Pandas, SQLite, SQL, Streamlit, Plotly, Excel / Power BI workflow.
+
+[Dataset and attribution](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
 
 ### 2. Customer Churn Prediction & Retention Intelligence
-**Python · Pandas · Scikit-learn · SQL · Streamlit · SHAP (optional)**
 
-A reproducible churn modelling workflow using IBM's public fictional telecom sample. In the verified held-out test run, Logistic Regression achieved ROC-AUC 0.8321, PR-AUC 0.6232, precision 0.5338, recall 0.7594 and F1 0.6269. Includes leakage-aware preprocessing, model comparison, validation-based threshold selection, confusion matrix, permutation importance and a scoring app.
+[![Repository](https://img.shields.io/badge/OPEN%20PROJECT-GitHub-181717?logo=github)](https://github.com/Himanshusharma000/customer-churn-retention-intelligence)
+[![CI](https://github.com/Himanshusharma000/customer-churn-retention-intelligence/actions/workflows/python-quality.yml/badge.svg)](https://github.com/Himanshusharma000/customer-churn-retention-intelligence/actions/workflows/python-quality.yml)
 
-[Project repository](https://github.com/Himanshusharma000/customer-churn-retention-intelligence) · [IBM dataset source](https://github.com/IBM/telco-customer-churn-on-icp4d)
+A reproducible machine-learning workflow using IBM's public fictional Telco Customer Churn sample. It compares multiple classifiers, uses independent preprocessing pipelines, selects a threshold on validation data and evaluates the final model on a held-out test set.
+
+**Verified sample test result (Logistic Regression):** ROC-AUC 0.8321 · PR-AUC 0.6232 · Precision 0.5338 · Recall 0.7594 · F1 0.6269.
+
+**Stack:** Python, Pandas, scikit-learn, SQL, SQLite, Streamlit; SHAP is optional.
+
+[IBM sample source](https://github.com/IBM/telco-customer-churn-on-icp4d)
 
 ### 3. Retail Demand Forecasting & Inventory Planning
-**Python · Pandas · Scikit-learn · Time Series · SQL · Streamlit**
 
-A retail sales forecasting case study using the M5 Walmart competition data. Includes chronological holdout evaluation, seasonal-naive and moving-average baselines, gradient-boosting forecasts, MAE/RMSE/WAPE and reorder guidance using user-entered inventory and lead-time assumptions.
+[![Repository](https://img.shields.io/badge/OPEN%20PROJECT-GitHub-181717?logo=github)](https://github.com/Himanshusharma000/retail-demand-forecasting)
+[![CI](https://github.com/Himanshusharma000/retail-demand-forecasting/actions/workflows/python-quality.yml/badge.svg)](https://github.com/Himanshusharma000/retail-demand-forecasting/actions/workflows/python-quality.yml)
 
-[Project repository](https://github.com/Himanshusharma000/retail-demand-forecasting) · [Kaggle dataset and rules](https://www.kaggle.com/competitions/m5-forecasting-accuracy/data)
+A retail forecasting case study designed around Walmart's M5 competition data. It compares forecasting baselines with a machine-learning model, uses chronological evaluation, reports MAE/RMSE/WAPE and translates forecasts into reorder guidance using user-entered inventory assumptions.
 
-## Other projects
-- [LIBTrack — Python + SQLite library manager](https://github.com/Himanshusharma000/Library-management-system)
-- [Health Awareness App — React + Express educational application](https://github.com/Himanshusharma000/health-awareness-app)
+**Stack:** Python, Pandas, scikit-learn, time-series feature engineering, SQL, SQLite, Streamlit.
+
+[Dataset and competition rules](https://www.kaggle.com/competitions/m5-forecasting-accuracy/data)
+
+> **Transparency note:** The current automated smoke test and committed dashboard screenshot use synthetic M5-shaped fixture data. A full run against the real Kaggle competition files is still pending Kaggle rule acceptance and API credentials. No real-M5 performance claim is made.
+
+---
+
+## 🧰 Tools and technologies
+
+| Area | Tools |
+|---|---|
+| Programming and analysis | Python, Pandas, NumPy |
+| Databases and querying | SQL, SQLite, PostgreSQL |
+| Machine learning | scikit-learn, model evaluation, feature engineering |
+| Dashboards and reporting | Streamlit, Plotly, Excel, Power BI workflow |
+| Development workflow | Git, GitHub, GitHub Actions |
+
+## 🧪 Engineering principles
+
+- Reproducible data preparation and documented run instructions.
+- Clear separation of training, validation and test data in modelling workflows.
+- Metric definitions and dataset limitations stated alongside results.
+- Automated checks for core pipelines and generated outputs.
+- Screenshots captured from running applications, not fabricated mockups.
+- No invented business impact, production deployment or unsupported skill claims.
+
+## 📚 More repositories
+
+- [LIBTrack — Library Management System](https://github.com/Himanshusharma000/Library-management-system)
+- [Health Awareness App](https://github.com/Himanshusharma000/health-awareness-app)
 - [Smart Task Manager](https://github.com/Himanshusharma000/todo-app)
 - [Pediatric Hospital Management UI — frontend prototype](https://github.com/Himanshusharma000/hospital-management-system)
 
-## Reproducibility and data transparency
-- Raw datasets are downloaded locally and are not committed to these repositories.
-- Dataset sources, terms, setup instructions and limitations are documented in each project.
-- Metrics are generated by reproducible CI runs and are reported with dataset context; no business impact is claimed.
-- Dashboard screenshots should be captured from the real running applications; no mock screenshots are presented as evidence.
-- The M5 inventory recommendations use user-supplied stock and lead-time assumptions; these fields are not provided by the sales dataset.
+## 📬 Contact
 
-## Contact
-- GitHub: [Himanshusharma000](https://github.com/Himanshusharma000)
-- Email: himanshusharma10802@gmail.com
-- LinkedIn: [linkedin.com/in/himanshuu24](https://linkedin.com/in/himanshuu24)
+- **Email:** [himanshusharma10802@gmail.com](mailto:himanshusharma10802@gmail.com)
+- **GitHub:** [Himanshusharma000](https://github.com/Himanshusharma000)
+- **LinkedIn:** [Himanshu Sharma](https://linkedin.com/in/himanshuu24)
+
+---
+
+<div align="center">
+
+*Learning continuously. Building carefully. Improving with evidence.*
+
+</div>
