@@ -1,61 +1,66 @@
 # Himanshu Sharma
 
-### Data Science Student | Python | SQL | Data Analytics | Machine Learning
+### Aspiring Data / BI Analyst | Python · SQL · Power BI · Data Analytics · Machine Learning
 
-I build practical projects in data analytics, machine learning and Python application development. This portfolio focuses on reproducible work, clear documentation and honest reporting of project scope.
+I build reproducible data projects around business questions: transaction analysis, customer retention and demand planning. My featured portfolio uses documented public datasets and clearly distinguishes source facts, modelling assumptions and generated outputs.
 
-## Featured Projects
+## Featured portfolio
 
-### 1. Sales Analytics
-![Sales Analytics dashboard preview](https://raw.githubusercontent.com/HimanshuSharma000/health-awareness-app/main/sales-analytics/docs/screenshots/sales-analytics-dashboard.png)
+### 1. E-commerce Business Intelligence & Revenue Analytics
+**Real source data:** UCI Online Retail II — 1,067,371 transaction lines from a UK online retailer across two years.
 
-Python, Pandas and NumPy workflow analysing 2,500 generated retail transactions. Produces revenue KPIs, category/store comparisons and monthly trends.
+Python · Pandas · SQLite · SQL · Streamlit · Plotly
 
-[Open project and source code](https://github.com/HimanshuSharma000/health-awareness-app/tree/main/sales-analytics) · [View README](https://github.com/HimanshuSharma000/health-awareness-app/blob/main/sales-analytics/README.md)
+- Data validation, cleaning and transaction-level transformation
+- Revenue, order, AOV, country and product KPI analysis
+- Cancellation/return analysis, customer RFM and cohort retention
+- Queryable SQLite database and interactive dashboard
 
-### 2. Customer Churn Prediction
-![Customer Churn model comparison preview](https://raw.githubusercontent.com/HimanshuSharma000/health-awareness-app/main/customer-churn-ml/docs/screenshots/customer-churn-model-comparison.png)
+[Open source, SQL and dashboard code](https://github.com/Himanshusharma000/health-awareness-app/tree/main/ecommerce-bi) · [Dataset source](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
 
-Scikit-learn classification study comparing Logistic Regression, Random Forest and Gradient Boosting with precision, recall, F1 and ROC-AUC.
+### 2. Customer Churn Prediction & Retention Intelligence
+**Real published sample:** IBM Telco Customer Churn — 7,043 anonymised rows representing a fictional telecom provider.
 
-[Open project and source code](https://github.com/HimanshuSharma000/health-awareness-app/tree/main/customer-churn-ml) · [View README](https://github.com/HimanshuSharma000/health-awareness-app/blob/main/customer-churn-ml/README.md)
+Python · Pandas · Scikit-learn · SQL · SHAP · Streamlit
 
-### 3. Student Attendance Analyser
-![Student attendance report preview](https://raw.githubusercontent.com/HimanshuSharma000/student-attendace-analyser-/main/docs/screenshots/student-attendance-report.png)
+- Leakage-aware train/validation/test workflow
+- Logistic Regression, Random Forest and HistGradientBoosting comparison
+- Imbalance-aware modelling and validation-based threshold selection
+- Precision, recall, F1, ROC-AUC, PR-AUC and confusion matrix
+- Permutation importance, optional SHAP explanations and SQL analysis
 
-Python CSV application calculating attendance percentages and identifying records below a configurable threshold, with automated unit tests.
+[Open source, model and app](https://github.com/Himanshusharma000/health-awareness-app/tree/main/churn-retention-intelligence) · [IBM dataset source](https://github.com/IBM/telco-customer-churn-on-icp4d)
 
-[Open project and source code](https://github.com/HimanshuSharma000/student-attendace-analyser-) · [View README](https://github.com/HimanshuSharma000/student-attendace-analyser-/blob/main/README.md)
+### 3. Demand Forecasting & Inventory Optimization
+**Real historical data:** M5 Walmart retail sales forecasting competition dataset.
 
-> **Dataset transparency:** Sales and churn projects use synthetic datasets. Attendance uses a demonstration CSV. None of the displayed values represent real company revenue, real customers or official university records.
+Python · Pandas · Scikit-learn · Time Series · SQL · Streamlit
 
-## Other Projects
+- Chronological holdout evaluation with seasonal-naive and moving-average baselines
+- Gradient-boosting model with lag and calendar features
+- MAE, RMSE and WAPE comparison
+- Recursive 28-day SKU/store forecasts
+- Reorder-point and suggested-order calculations using user-entered stock, lead-time and service-level assumptions
 
-| Project | Description | Repository |
-|---|---|---|
-| LIBTrack | Python and SQLite command-line library manager | [Open project](https://github.com/HimanshuSharma000/Library-management-system) |
-| Health Awareness App | React frontend and Express/MongoDB educational application | [Open project](https://github.com/HimanshuSharma000/health-awareness-app/tree/main/health-awareness-app) |
-| Smart Task Manager | Browser task manager with search, filters and localStorage | [Open project](https://github.com/HimanshuSharma000/todo-app) |
-| Pediatric Hospital Management UI | Single-page frontend prototype | [Open project](https://github.com/HimanshuSharma000/hospital-management-system) |
-| Cognitive Risk Classification Study | PCA and classifier comparison on synthetic data; not a medical diagnostic model | [Open project](https://github.com/HimanshuSharma000/health-awareness-app/tree/main/alzheimer-ml) |
+[Open source, forecast and app](https://github.com/Himanshusharma000/health-awareness-app/tree/main/demand-inventory-forecasting) · [Dataset and competition rules](https://www.kaggle.com/competitions/m5-forecasting-accuracy/data)
 
-## Technical Areas
+## Reproducibility and data transparency
 
-- Python programming, CSV handling and unit testing
-- Pandas and NumPy data preparation and aggregation
-- Scikit-learn classification and model evaluation
-- SQL and SQLite database operations
-- React, JavaScript, Node.js and Express
-- MongoDB data models
-- HTML and CSS
+- Raw datasets are downloaded by the project scripts and are not committed to GitHub.
+- Each project documents the source, license/terms, setup, outputs and limitations.
+- No synthetic metrics, fabricated business impact, live-company claims or unverified deployments are presented.
+- Run the pipelines locally before quoting any metric in a CV or interview.
+- Screenshots should be captured from the locally running dashboards after the datasets and pipelines have been run; no mock screenshots are represented as real app output.
 
-## Portfolio Documentation
+## Other projects
 
-- [Project Status and CV Guidance](PROJECT_STATUS.md)
-- [Detailed Portfolio Audit](https://github.com/HimanshuSharma000/health-awareness-app/blob/main/PORTFOLIO_AUDIT.md)
+- [LIBTrack — Python + SQLite library manager](https://github.com/Himanshusharma000/Library-management-system)
+- [Health Awareness App — React + Express educational application](https://github.com/Himanshusharma000/health-awareness-app/tree/main/health-awareness-app)
+- [Smart Task Manager](https://github.com/Himanshusharma000/todo-app)
+- [Pediatric Hospital Management UI — frontend prototype](https://github.com/Himanshusharma000/hospital-management-system)
 
 ## Contact
 
-- GitHub: [Himanshusharma000](https://github.com/HimanshuSharma000)
+- GitHub: [Himanshusharma000](https://github.com/Himanshusharma000)
 - Email: himanshusharma10802@gmail.com
 - LinkedIn: [linkedin.com/in/himanshuu24](https://linkedin.com/in/himanshuu24)
