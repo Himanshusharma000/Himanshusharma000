@@ -9,7 +9,7 @@ I build reproducible data projects around business questions: transaction analys
 ### 1. E-commerce Business Intelligence & Revenue Analytics
 **Python · Pandas · SQL · SQLite · Streamlit · Plotly · Power BI**
 
-End-to-end analysis of the UCI Online Retail II historical transaction dataset. The verified run processed 1,067,371 source rows and retained 1,041,670 positive sales lines, with £20,972,594.57 historical transaction revenue (not profit). Includes data validation and cleaning, revenue and order KPIs, country/product analysis, cancellation analysis, RFM segmentation, cohort retention, a SQLite database, SQL queries and an interactive dashboard.
+End-to-end analysis of the UCI Online Retail II historical transaction dataset. The verified run processed 1,067,371 source rows and retained 1,041,670 positive sales lines, with £20,972,594.57 positive-sales transaction revenue before deducting returns/cancellations (not net revenue, profit or margin). Includes data validation and cleaning, revenue and order KPIs, country/product analysis, cancellation analysis, RFM segmentation, cohort retention, a SQLite database, SQL queries and an interactive dashboard.
 
 [Project repository](https://github.com/Himanshusharma000/ecommerce-business-intelligence) · [UCI dataset](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
 
