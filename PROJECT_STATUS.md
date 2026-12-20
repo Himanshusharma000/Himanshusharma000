@@ -1,21 +1,25 @@
 # Project Status and CV Guidance
 
-This is the short version of the portfolio review. See the [detailed portfolio audit](https://github.com/Himanshusharma000/health-awareness-app/blob/main/PORTFOLIO_AUDIT.md) for evidence and limitations.
+See the [detailed portfolio audit](https://github.com/HimanshuSharma000/health-awareness-app/blob/main/PORTFOLIO_AUDIT.md) for the source-level findings, limitations and verification notes.
 
-## Best projects for Data / BI Analyst roles
+## Recommended top three for Data / BI Analyst applications
 
-1. **Sales Analytics** — synthetic retail transactions, KPI calculations, category/store comparisons and monthly revenue exports.
-2. **Customer Churn Prediction** — synthetic dataset, feature preparation, three classifier comparisons and evaluation metrics.
-3. **Student Attendance Analyser** — CSV processing, attendance percentages, threshold alerts and unit tests. GitHub Actions passed on 20 December 2026.
+1. **[Sales Analytics](https://github.com/HimanshuSharma000/health-awareness-app/tree/main/sales-analytics)** — synthetic retail transactions, revenue KPIs, category/store comparisons and monthly trends. Includes a reproducible visual preview.
+2. **[Customer Churn Prediction](https://github.com/HimanshuSharma000/health-awareness-app/tree/main/customer-churn-ml)** — synthetic customer data, three Scikit-learn classifiers and evaluation using precision, recall, F1 and ROC-AUC. Includes a reproducible model comparison preview.
+3. **[Student Attendance Analyser](https://github.com/HimanshuSharma000/student-attendace-analyser-)** — Python CSV processing, attendance percentages, threshold alerts and automated unit tests. Includes a reproducible attendance report preview.
 
 ## Additional projects
 
-- **LIBTrack:** Python + SQLite CLI with a separated database layer and six unit tests. GitHub Actions passed on 20 December 2026. Local single-user prototype.
-- **Health Awareness App:** React + Express + MongoDB learning project. Frontend lint/build and backend syntax CI passed on 20 December 2026; MongoDB integration and Docker runtime are not yet verified.
-- **Smart Task Manager:** browser-only task app using localStorage; no backend or cloud sync.
-- **Pediatric Hospital Management UI:** frontend prototype only; no verified backend or database.
-- **Cognitive Risk Classification Study:** synthetic-data PCA/classifier exercise, not Alzheimer's detection.
+- **[LIBTrack](https://github.com/HimanshuSharma000/Library-management-system):** Python + SQLite CLI with separated database logic and six unit tests. GitHub Actions passed.
+- **[Health Awareness App](https://github.com/HimanshuSharma000/health-awareness-app/tree/main/health-awareness-app):** React + Express/MongoDB educational application. Frontend lint/build and backend checks passed; live MongoDB integration and Docker runtime remain unverified.
+- **[Smart Task Manager](https://github.com/HimanshuSharma000/todo-app):** browser-only task app using localStorage; no backend or cloud sync.
+- **[Pediatric Hospital Management UI](https://github.com/HimanshuSharma000/hospital-management-system):** frontend prototype only; no verified backend or database.
+- **[Cognitive Risk Classification Study](https://github.com/HimanshuSharma000/health-awareness-app/tree/main/alzheimer-ml):** synthetic-data PCA/classifier exercise, not Alzheimer's detection.
 
-## Important
+## Verification and honesty
 
-Code existing in a repository does not automatically prove successful execution. Check the linked GitHub Actions runs and run each project's documented commands before claiming it is fully tested. Do not present synthetic metrics as real business outcomes or claim deployments that have not been verified.
+- The Sales Analytics and Churn preview generators rerun the committed source workflows and build visual reports from their outputs.
+- The Attendance preview is generated from the committed sample CSV.
+- Sample datasets are synthetic or demonstration data. They are not company revenue, real customer records or official university attendance.
+- Check each repository's Actions tab for the latest test and preview-generation status before claiming that a new change has passed.
+- Do not claim unverified deployments, production usage, business impact or medical capability.
